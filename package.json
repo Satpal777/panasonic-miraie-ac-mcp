@@ -1,0 +1,46 @@
+{
+  "name": "miraie-ac",
+  "version": "1.0.0",
+  "description": "TypeScript / JavaScript API library and MCP Server for Panasonic MirAIe Air Conditioners",
+  "main": "src/index.ts",
+  "module": "src/index.ts",
+  "type": "module",
+  "bin": {
+    "miraie-mcp": "./src/mcp-server.ts"
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "bun test",
+    "build": "bun build ./src/index.ts --outdir ./dist --target node",
+    "example": "bun run example.ts",
+    "mcp": "bun run ./src/mcp-server.ts"
+  },
+  "keywords": [
+    "miraie",
+    "panasonic",
+    "ac",
+    "air-conditioner",
+    "smart-home",
+    "mcp",
+    "model-context-protocol",
+    "mqtt",
+    "bun",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "mqtt": "^5.10.3",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "typescript": "^5.7.3"
+  }
+}

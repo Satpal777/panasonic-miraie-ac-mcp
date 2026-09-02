@@ -1,0 +1,11 @@
+# Exclude test and scratch files from npm publish package
+test/
+example.ts
+temp_*
+*.tmp*
+.tmp*
+.*.ts
+.env
+.env.*
+.agents/
+*.log
